@@ -1,53 +1,49 @@
 # Citation / Цитирование
 
-## English
+Cite the language edition you actually used. No DOI or separately numbered edition has been assigned; the links below point directly to the published PDF files.
 
-**APA**
-```
-Sarnadsky, N. (2026). The Law of Absolute Infection. GitHub.
-https://github.com/Sarnadsky/law-of-absolute-infection
-```
+Цитируйте то языковое издание, которым вы пользовались. DOI и отдельный номерной релиз пока не присвоены; ссылки ниже ведут непосредственно к опубликованным PDF-файлам.
 
-**Chicago**
-```
-Sarnadsky, Nikita. "The Law of Absolute Infection." 2026.
-https://github.com/Sarnadsky/law-of-absolute-infection
-```
+## English edition — English translation
+
+**APA 7**
+
+Sarnadsky, N. (2026). *The law of absolute infection* [English translation]. https://github.com/Sarnadsky/Law-of-Absolute-Infection/blob/main/docs/en/The_Law_of_Absolute_Infection_EN.pdf
+
+**Chicago (bibliography)**
+
+Sarnadsky, Nikita. *The Law of Absolute Infection*. English translation. 2026. https://github.com/Sarnadsky/Law-of-Absolute-Infection/blob/main/docs/en/The_Law_of_Absolute_Infection_EN.pdf.
 
 **BibTeX**
+
 ```bibtex
-@misc{sarnadsky2026lawofabsoluteinfection,
-  author    = {Sarnadsky, Nikita},
-  title     = {The Law of Absolute Infection},
-  year      = {2026},
-  publisher = {GitHub},
-  url       = {https://github.com/Sarnadsky/law-of-absolute-infection}
+@book{sarnadsky2026lawofabsoluteinfection,
+  author = {Sarnadsky, Nikita},
+  title  = {The Law of Absolute Infection},
+  year   = {2026},
+  note   = {English translation},
+  url    = {https://github.com/Sarnadsky/Law-of-Absolute-Infection/blob/main/docs/en/The_Law_of_Absolute_Infection_EN.pdf}
 }
 ```
 
----
+## Русское издание — оригинал
 
-## Русский
+**APA 7**
 
-**APA**
-```
-Сарнадский, Н. (2026). Закон абсолютного заражения. GitHub.
-https://github.com/Sarnadsky/law-of-absolute-infection
-```
+Сарнадский, Н. (2026). *Закон абсолютного заражения* [Оригинал на русском языке]. https://github.com/Sarnadsky/Law-of-Absolute-Infection/blob/main/docs/ru/Zakon_Absolyutnogo_Zarazheniya_RU.pdf
 
-**Chicago**
-```
-Сарнадский, Никита. «Закон абсолютного заражения». 2026.
-https://github.com/Sarnadsky/law-of-absolute-infection
-```
+**Chicago (библиография)**
+
+Сарнадский, Никита. *Закон абсолютного заражения*. Оригинал на русском языке. 2026. https://github.com/Sarnadsky/Law-of-Absolute-Infection/blob/main/docs/ru/Zakon_Absolyutnogo_Zarazheniya_RU.pdf.
 
 **BibTeX**
+
 ```bibtex
-@misc{sarnadsky2026zakonabsolyutnogozarazheniya,
-  author    = {Сарнадский, Никита},
-  title     = {Закон абсолютного заражения},
-  year      = {2026},
-  publisher = {GitHub},
-  url       = {https://github.com/Sarnadsky/law-of-absolute-infection}
+@book{sarnadsky2026zakonabsolyutnogozarazheniya,
+  author = {Сарнадский, Никита},
+  title  = {Закон абсолютного заражения},
+  year   = {2026},
+  note   = {Original Russian edition},
+  url    = {https://github.com/Sarnadsky/Law-of-Absolute-Infection/blob/main/docs/ru/Zakon_Absolyutnogo_Zarazheniya_RU.pdf}
 }
 ```

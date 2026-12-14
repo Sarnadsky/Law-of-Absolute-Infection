@@ -1,20 +1,30 @@
-# Changelog
+# Changelog / История изменений
 
-All notable changes to The Law of Absolute Infection project will be documented in this file.
+This file records changes to the public repository.
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
-and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
-
-## [Unreleased]
+## 2026-12-14 — Initial publication
 
 ### Added
-- Initial English and Russian document files in Markdown and PDF formats.
-- Bilingual project README and citation formats (APA, Chicago, BibTeX).
-- Bilingual CC BY-NC-SA 4.0 license documentation.
-- Documentation directories for English and Russian editions.
-- Assets directory for future author-approved visual materials.
 
-### Notes
-- The PDFs are preserved from the supplied source files; only their filenames have been normalized for repository use.
-- The Markdown editions are reconstructed from the corresponding PDFs, with page furniture removed and paragraph flow restored.
-- No Zenodo DOI has been assigned in this repository draft; the citation metadata therefore points to the GitHub project URL only.
+- The original Russian manuscript and the English translation, each in Markdown and PDF formats.
+- A bilingual project README.
+- APA, Chicago, and BibTeX citation formats for both language editions.
+- A bilingual license notice for CC BY-NC-SA 4.0.
+
+### Source-file integrity
+
+- The four manuscript files are published byte-for-byte as supplied in the source archive.
+- The PDFs are the supplied editions; the Markdown files provide searchable, text-based editions.
+- No DOI or separately numbered release has been assigned.
+
+## 2026-12-14 — Repository cleanup and documentation refinement
+
+### Changed
+
+- Clarified the scope of the license notice and aligned its ShareAlike summary with the official legal code.
+- Updated citation examples to identify the language edition and link directly to the corresponding PDF.
+- Standardized repository links and clarified that the license is non-commercial.
+
+### Removed
+
+- Removed the unused `assets/README.md` placeholder. No approved visual assets are currently part of the publication.

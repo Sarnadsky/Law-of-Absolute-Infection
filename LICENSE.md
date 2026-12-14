@@ -1,77 +1,65 @@
-# License / Лицензия
+# License notice / Уведомление о лицензии
 
-**[English](#english) | [Русский](#русский)**
+SPDX-License-Identifier: CC-BY-NC-SA-4.0
 
----
+**Copyright © 2026 Nikita Sarnadsky / Никита Сарнадский.**
 
-## English
+The Russian original and the English translation of *The Law of Absolute Infection*, including the corresponding Markdown and PDF editions in `docs/`, are licensed under the **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)** license.
 
-This work is licensed under the **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0)**.
+Русский оригинал и английский перевод *Закона абсолютного заражения*, включая соответствующие Markdown- и PDF-издания в папке `docs/`, распространяются на условиях лицензии **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)**.
 
-[![CC BY-NC-SA 4.0](https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+This page is an informational summary, not a replacement for the license text. The official legal code governs.
 
-### You are free to:
+Эта страница содержит информационное резюме, а не заменяет текст лицензии. Юридическую силу имеет официальный текст лицензии.
 
-- **Share** — copy and redistribute the material in any medium or format
-- **Adapt** — remix, transform, and build upon the material
+## Official license text / Официальный текст лицензии
 
-### Under the following terms:
+- [English legal code](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode)
+- [Русский юридический текст](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.ru)
+- [License deed / Краткое описание лицензии](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
-- **Attribution** — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
-- **NonCommercial** — You may not use the material for commercial purposes.
-- **ShareAlike** — If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.
+## License conditions / Условия лицензии
 
-### No additional restrictions
+You are free to:
 
-You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.
+- **Share** — copy and redistribute the material in any medium or format.
+- **Adapt** — remix, transform, and build upon the material.
 
-### Full License Text
+Under these conditions:
 
-The full legal text of this license is available at:
-https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+- **Attribution (BY)** — give appropriate credit, link to the license, and indicate whether changes were made. Do not imply that the author endorses you or your use.
+- **NonCommercial (NC)** — do not use the material primarily for commercial advantage or monetary compensation.
+- **ShareAlike (SA)** — when sharing adapted material, apply the same license elements, this version or a later version, or a BY-NC-SA-compatible license as defined by the legal code.
 
----
+You may not apply additional legal terms or technological measures that restrict others from doing anything the license permits. Applicable copyright exceptions and limitations remain unaffected.
 
 ### Attribution
 
-When sharing or adapting this work, please attribute as follows:
+When sharing or adapting this work, please credit the author:
 
-> Sarnadsky, N. (2026). *The Law of Absolute Infection / Закон абсолютного заражения*. https://github.com/Sarnadsky/law-of-absolute-infection  
-> Licensed under CC BY-NC-SA 4.0
+> Nikita Sarnadsky, *The Law of Absolute Infection / Закон абсолютного заражения*, 2026.  
+> [Project repository](https://github.com/Sarnadsky/Law-of-Absolute-Infection).  
+> Licensed under CC BY-NC-SA 4.0.
 
----
+## Условия лицензии
 
-## Русский
+Вы можете свободно:
 
-Данная работа распространяется на условиях лицензии **Creative Commons «Attribution-NonCommercial-ShareAlike» («Атрибуция — Некоммерческое использование — На тех же условиях») 4.0 Международная (CC BY-NC-SA 4.0)**.
+- **Делиться** — копировать и распространять материал на любом носителе и в любом формате.
+- **Создавать производные произведения** — перерабатывать, преобразовывать и использовать материал как основу новых произведений.
 
-[![CC BY-NC-SA 4.0](https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ru)
+При соблюдении следующих условий:
 
-### Вы можете свободно:
+- **Атрибуция (BY)** — необходимо указать автора, дать ссылку на лицензию и отметить внесённые изменения. Нельзя создавать впечатление, что автор одобряет вас или способ использования произведения.
+- **Некоммерческое использование (NC)** — материал нельзя использовать преимущественно для получения коммерческого преимущества или денежного вознаграждения.
+- **Сохранение условий (SA)** — при распространении адаптированного материала необходимо применить лицензию с теми же элементами, эту или более позднюю версию либо совместимую с BY-NC-SA лицензию в соответствии с юридическим текстом.
 
-- **Делиться** — копировать и распространять материал на любом носителе и в любом формате
-- **Создавать производные произведения** — перерабатывать, преобразовывать и использовать материал в собственных целях
-
-### При соблюдении следующих условий:
-
-- **Атрибуция** — Вы должны указать авторство, дать ссылку на лицензию и сообщить, если в материал были внесены изменения. Вы вправе делать это любым разумным способом, но не таким, который свидетельствовал бы о том, что лицензиар одобряет вас или ваш способ использования произведения.
-- **Некоммерческое использование** — Вы не вправе использовать материал в коммерческих целях.
-- **На тех же условиях** — Если вы перерабатываете, преобразуете материал или берёте его за основу для производного произведения, вы обязаны распространять переработанный вами материал на условиях той же лицензии, в соответствии с которой распространяется оригинал.
-
-### Без дополнительных ограничений
-
-Вы не вправе применять юридические условия или технические меры, которые юридически ограничивают других в осуществлении действий, разрешённых лицензией.
-
-### Полный текст лицензии
-
-Полный юридический текст лицензии доступен по адресу:
-https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.ru
-
----
+Нельзя применять дополнительные юридические условия или технические меры, ограничивающие действия, разрешённые лицензией. Применимые исключения и ограничения авторского права сохраняют силу.
 
 ### Атрибуция
 
-При распространении или адаптации данной работы укажите авторство следующим образом:
+При распространении или адаптации укажите авторство:
 
-> Сарнадский, Н. (2026). *Закон абсолютного заражения / The Law of Absolute Infection*. https://github.com/Sarnadsky/law-of-absolute-infection  
-> Лицензировано под CC BY-NC-SA 4.0
+> Никита Сарнадский. *Закон абсолютного заражения / The Law of Absolute Infection*. 2026.  
+> [Репозиторий проекта](https://github.com/Sarnadsky/Law-of-Absolute-Infection).  
+> Лицензия CC BY-NC-SA 4.0.

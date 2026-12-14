@@ -1,10 +1,10 @@
 # Закон абсолютного заражения / The Law of Absolute Infection
 
-### A philosophical text on neutrality, description, and the structure of infection
+### A philosophical work on neutrality, description, and the structure of infection
 
-[![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-green)](LICENSE.md)
-[![Languages](https://img.shields.io/badge/languages-EN%20%7C%20RU-orange)](https://github.com/Sarnadsky/law-of-absolute-infection)
-[![Year](https://img.shields.io/badge/year-2026-lightgrey)](https://github.com/Sarnadsky/law-of-absolute-infection)
+[![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-blue)](LICENSE.md)
+[![Languages](https://img.shields.io/badge/languages-EN%20%7C%20RU-orange)](https://github.com/Sarnadsky/Law-of-Absolute-Infection)
+[![Year](https://img.shields.io/badge/year-2026-lightgrey)](https://github.com/Sarnadsky/Law-of-Absolute-Infection)
 
 **[English](#english) | [Русский](#русский)**
 
@@ -22,21 +22,14 @@ A further part of the argument concerns language as a pre-cognitive system that 
 
 | Language | Format | File |
 |---|---|---|
-| English (translation) | Markdown | [`docs/en/The_Law_of_Absolute_Infection_EN.md`](docs/en/The_Law_of_Absolute_Infection_EN.md) |
-| English (translation) | PDF | [`docs/en/The_Law_of_Absolute_Infection_EN.pdf`](docs/en/The_Law_of_Absolute_Infection_EN.pdf) |
-| Russian (original) | Markdown | [`docs/ru/Zakon_Absolyutnogo_Zarazheniya_RU.md`](docs/ru/Zakon_Absolyutnogo_Zarazheniya_RU.md) |
-| Russian (original) | PDF | [`docs/ru/Zakon_Absolyutnogo_Zarazheniya_RU.pdf`](docs/ru/Zakon_Absolyutnogo_Zarazheniya_RU.pdf) |
+| English (translation) | Markdown | [The_Law_of_Absolute_Infection_EN.md](docs/en/The_Law_of_Absolute_Infection_EN.md) |
+| English (translation) | PDF | [The_Law_of_Absolute_Infection_EN.pdf](docs/en/The_Law_of_Absolute_Infection_EN.pdf) |
+| Russian (original) | Markdown | [Zakon_Absolyutnogo_Zarazheniya_RU.md](docs/ru/Zakon_Absolyutnogo_Zarazheniya_RU.md) |
+| Russian (original) | PDF | [Zakon_Absolyutnogo_Zarazheniya_RU.pdf](docs/ru/Zakon_Absolyutnogo_Zarazheniya_RU.pdf) |
 
 ### Citation
 
-See [`CITATION.md`](CITATION.md) for APA, Chicago, and BibTeX formats.
-
-**Quick APA:**
-
-```
-Sarnadsky, N. (2026). The Law of Absolute Infection. GitHub.
-https://github.com/Sarnadsky/law-of-absolute-infection
-```
+See [CITATION.md](CITATION.md) for APA, Chicago, and BibTeX references for both language editions. No DOI or separately numbered release has been assigned.
 
 ### Author
 
@@ -45,7 +38,7 @@ https://github.com/Sarnadsky/law-of-absolute-infection
 
 ### License
 
-Licensed under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](LICENSE.md).
+The Russian original and English translation, including their Markdown and PDF editions, are licensed under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). The license permits sharing and adaptation for non-commercial purposes, subject to attribution and share-alike conditions. See the [bilingual license notice](LICENSE.md) and the official legal code in [English](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode) or [Russian](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.ru).
 
 ---
 
@@ -61,21 +54,14 @@ Licensed under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 Intern
 
 | Язык | Формат | Файл |
 |---|---|---|
-| Английский (перевод) | Markdown | [`docs/en/The_Law_of_Absolute_Infection_EN.md`](docs/en/The_Law_of_Absolute_Infection_EN.md) |
-| Английский (перевод) | PDF | [`docs/en/The_Law_of_Absolute_Infection_EN.pdf`](docs/en/The_Law_of_Absolute_Infection_EN.pdf) |
-| Русский (оригинал) | Markdown | [`docs/ru/Zakon_Absolyutnogo_Zarazheniya_RU.md`](docs/ru/Zakon_Absolyutnogo_Zarazheniya_RU.md) |
-| Русский (оригинал) | PDF | [`docs/ru/Zakon_Absolyutnogo_Zarazheniya_RU.pdf`](docs/ru/Zakon_Absolyutnogo_Zarazheniya_RU.pdf) |
+| Английский (перевод) | Markdown | [The_Law_of_Absolute_Infection_EN.md](docs/en/The_Law_of_Absolute_Infection_EN.md) |
+| Английский (перевод) | PDF | [The_Law_of_Absolute_Infection_EN.pdf](docs/en/The_Law_of_Absolute_Infection_EN.pdf) |
+| Русский (оригинал) | Markdown | [Zakon_Absolyutnogo_Zarazheniya_RU.md](docs/ru/Zakon_Absolyutnogo_Zarazheniya_RU.md) |
+| Русский (оригинал) | PDF | [Zakon_Absolyutnogo_Zarazheniya_RU.pdf](docs/ru/Zakon_Absolyutnogo_Zarazheniya_RU.pdf) |
 
 ### Цитирование
 
-Форматы APA, Chicago и BibTeX приведены в файле [`CITATION.md`](CITATION.md).
-
-**Краткая форма APA:**
-
-```
-Сарнадский, Н. (2026). Закон абсолютного заражения. GitHub.
-https://github.com/Sarnadsky/law-of-absolute-infection
-```
+Форматы APA, Chicago и BibTeX для обоих языковых изданий приведены в файле [CITATION.md](CITATION.md). DOI и отдельный номерной релиз пока не присвоены.
 
 ### Автор
 
@@ -84,4 +70,4 @@ https://github.com/Sarnadsky/law-of-absolute-infection
 
 ### Лицензия
 
-Работа распространяется на условиях [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](LICENSE.md).
+Русский оригинал и английский перевод, включая их Markdown- и PDF-версии, распространяются на условиях [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). Лицензия разрешает распространение и переработку в некоммерческих целях при соблюдении условий указания авторства и сохранения условий. См. [двуязычное уведомление о лицензии](LICENSE.md) и официальный юридический текст на [английском](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode) или [русском](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.ru).
