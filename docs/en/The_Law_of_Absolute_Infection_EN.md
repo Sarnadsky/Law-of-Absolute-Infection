@@ -1,7 +1,7 @@
 # The Law of Absolute Infection
 
 **Nikita Sarnadsky**  
-2026
+*Written in May 2026*
 
 ---
 
