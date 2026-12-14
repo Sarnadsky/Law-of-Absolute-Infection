@@ -13,9 +13,20 @@ This file records changes to the public repository.
 
 ### Source-file integrity
 
-- The four manuscript files are published byte-for-byte as supplied in the source archive.
+- At initial publication, all four manuscript files matched the supplied source archive byte-for-byte. The Markdown editions have since received the composition-date note described below.
 - The PDFs are the supplied editions; the Markdown files provide searchable, text-based editions.
 - No DOI or separately numbered release has been assigned.
+
+## 2026-12-14 — Composition date recorded
+
+### Changed
+
+- Recorded May 2026 as the composition date in the README, citation metadata, and both Markdown manuscript editions.
+- Clarified that the composition date is distinct from the repository publication date.
+
+### Preserved
+
+- The supplied PDF editions are unchanged.
 
 ## 2026-12-14 — Repository cleanup and documentation refinement
 
