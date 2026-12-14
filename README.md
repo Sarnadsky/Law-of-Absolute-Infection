@@ -34,7 +34,7 @@ See [CITATION.md](CITATION.md) for APA, Chicago, and BibTeX references for both 
 ### Author
 
 **Nikita Sarnadsky**  
-2026
+**Written:** May 2026
 
 ### License
 
@@ -66,7 +66,7 @@ The Russian original and English translation, including their Markdown and PDF e
 ### Автор
 
 **Никита Сарнадский**  
-2026
+**Написано:** май 2026 года
 
 ### Лицензия
 
