@@ -1,8 +1,8 @@
 # Citation / Цитирование
 
-Cite the language edition you actually used. No DOI or separately numbered edition has been assigned; the links below point directly to the published PDF files.
+Cite the language edition you actually used. The work was written in May 2026; this is its composition date, not the date of the current repository publication. No DOI or separately numbered edition has been assigned; the links below point directly to the published PDF files.
 
-Цитируйте то языковое издание, которым вы пользовались. DOI и отдельный номерной релиз пока не присвоены; ссылки ниже ведут непосредственно к опубликованным PDF-файлам.
+Цитируйте то языковое издание, которым вы пользовались. Работа была написана в мае 2026 года; это дата создания произведения, а не дата текущей публикации в репозитории. DOI и отдельный номерной релиз пока не присвоены; ссылки ниже ведут непосредственно к опубликованным PDF-файлам.
 
 ## English edition — English translation
 
@@ -21,7 +21,7 @@ Sarnadsky, Nikita. *The Law of Absolute Infection*. English translation. 2026. h
   author = {Sarnadsky, Nikita},
   title  = {The Law of Absolute Infection},
   year   = {2026},
-  note   = {English translation},
+  note   = {English translation; written in May 2026},
   url    = {https://github.com/Sarnadsky/Law-of-Absolute-Infection/blob/main/docs/en/The_Law_of_Absolute_Infection_EN.pdf}
 }
 ```
@@ -43,7 +43,7 @@ Sarnadsky, Nikita. *The Law of Absolute Infection*. English translation. 2026. h
   author = {Сарнадский, Никита},
   title  = {Закон абсолютного заражения},
   year   = {2026},
-  note   = {Original Russian edition},
+  note   = {Original Russian edition; written in May 2026},
   url    = {https://github.com/Sarnadsky/Law-of-Absolute-Infection/blob/main/docs/ru/Zakon_Absolyutnogo_Zarazheniya_RU.pdf}
 }
 ```
